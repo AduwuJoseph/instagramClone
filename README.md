@@ -1,32 +1,103 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# Instagram Clone - React Native App
 
-# Getting Started
+A fully functional Instagram-like mobile application built with React Native, featuring a modern UI and core social media functionalities.
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+## Features
 
-## Step 1: Start Metro
+### ✨ Core Features
+- **Authentication System** - Mock authentication with user management
+- **Home Feed** - Instagram-like post feed with infinite scroll
+- **Stories** - Story creation, viewing, and highlights
+- **Search & Explore** - User search and content discovery
+- **Camera Integration** - Photo capture and post creation
+- **User Profiles** - Complete profile management with post grids
+- **Social Interactions** - Like, comment, and follow functionality
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+### 🛠 Technical Features
+- **React Navigation** - Tab and stack navigation
+- **Redux Toolkit** - State management for posts, users, and auth
+- **TypeScript** - Full type safety throughout the app
+- **Modern UI** - Dark theme with Instagram-inspired design
+- **Responsive Design** - Optimized for different screen sizes
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+## Installation & Setup
 
-```sh
-# Using npm
-npm start
+### Prerequisites
+- Node.js (version 20.19.4 or higher recommended)
+- React Native CLI
+- Android Studio (for Android development)
+- Xcode (for iOS development, macOS only)
 
-# OR using Yarn
-yarn start
+### Step 1: Install Dependencies
+```bash
+npm install
 ```
 
-## Step 2: Build and run your app
+### Step 2: iOS Setup (macOS only)
+```bash
+cd ios
+pod install
+cd ..
+```
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
+### Step 3: Run the Application
 
-### Android
+For Android:
+```bash
+npx react-native run-android
+```
 
-```sh
-# Using npm
-npm run android
+For iOS:
+```bash
+npx react-native run-ios
+```
+
+## Project Structure
+
+```
+src/
+├── components/          # Reusable UI components
+│   ├── PostCard.tsx    # Instagram post component
+│   └── StoryList.tsx   # Stories horizontal list
+├── navigation/          # Navigation configuration
+│   ├── AppNavigator.tsx
+│   └── MainTabNavigator.tsx
+├── screens/            # Screen components
+│   ├── HomeScreen.tsx
+│   ├── SearchScreen.tsx
+│   ├── CameraScreen.tsx
+│   ├── ProfileScreen.tsx
+│   ├── ActivityScreen.tsx
+│   └── AuthScreen.tsx
+├── store/              # Redux store and slices
+│   ├── index.ts
+│   ├── authSlice.ts
+│   ├── postsSlice.ts
+│   └── hooks.ts
+├── types/              # TypeScript type definitions
+│   └── index.ts
+└── utils/              # Utilities and mock data
+    └── mockData.ts
+```
+
+## Key Features Implemented
+
+### 📱 Instagram-like UI
+- Dark theme with modern design
+- Tab navigation with 5 main screens
+- Stories horizontal scroll
+- Post feed with like/comment functionality
+- Search and explore grid
+- User profile with post grid
+
+### 🔧 Technical Implementation
+- Redux Toolkit for state management
+- TypeScript for type safety
+- React Navigation for routing
+- Mock data for demonstration
+- Responsive design principles
+
+This project demonstrates modern React Native development with a complete Instagram-like social media app.
 
 # OR using Yarn
 yarn android
